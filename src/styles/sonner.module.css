@@ -1,0 +1,309 @@
+/*
+ * Restyled Sonner Toast
+ * ---------------------
+ * A small set of CSS overrides to refine Sonner's default toast styles.
+ * Designed to work with Sonner's default markup and class names.
+ *
+ * Features:
+ * - Theme-aware (light / dark)
+ * - Optional richColors support
+ * - Improved button styling
+ * - Minimal overrides
+ */
+
+/* ====================================== */
+/*      Global Variable Declarations      */
+/* ====================================== */
+
+/* -- Light theme and inverted toasts in dark theme -- */
+.toaster,
+.toaster[data-sonner-theme='light'],
+.toaster[data-sonner-theme='dark'] .toast[data-invert='true'] {
+  --normal-re-bg: hsl(0, 0%, 100%);
+  --normal-re-border: hsl(0, 0%, 89.8%);
+  --normal-re-text: hsl(0, 0%, 4%);
+
+  --success-re-bg: hsl(143, 85%, 96%);
+  --success-re-border: hsl(145, 92%, 87%);
+  --success-re-text: hsl(140, 100%, 27%);
+
+  --info-re-bg: hsl(208, 100%, 97%);
+  --info-re-border: hsl(221, 91%, 93%);
+  --info-re-text: hsl(210, 92%, 45%);
+
+  --warning-re-bg: hsl(49, 100%, 97%);
+  --warning-re-border: hsl(49, 91%, 84%);
+  --warning-re-text: hsl(31, 92%, 45%);
+
+  --error-re-bg: hsl(359, 100%, 97%);
+  --error-re-border: hsl(359, 100%, 94%);
+  --error-re-text: hsl(360, 100%, 45%);
+}
+
+/* -- Dark theme and inverted toasts in light theme -- */
+.toaster[data-sonner-theme='dark'],
+.toaster[data-sonner-theme='light'] .toast[data-invert='true'] {
+  --normal-re-bg: hsl(0, 0%, 8%);
+  --normal-re-border: hsl(0, 0%, 17%);
+  --normal-re-text: hsl(0, 0%, 98%);
+
+  --success-re-bg: hsl(150, 100%, 6%);
+  --success-re-border: hsl(147, 100%, 12%);
+  --success-re-text: hsl(150, 86%, 65%);
+
+  --info-re-bg: hsl(215, 100%, 6%);
+  --info-re-border: hsl(223, 43%, 17%);
+  --info-re-text: hsl(216, 87%, 65%);
+
+  --warning-re-bg: hsl(64, 100%, 6%);
+  --warning-re-border: hsl(60, 100%, 9%);
+  --warning-re-text: hsl(46, 87%, 65%);
+
+  --error-re-bg: hsl(358, 76%, 10%);
+  --error-re-border: hsl(357, 89%, 16%);
+  --error-re-text: hsl(358, 100%, 81%);
+}
+
+.toaster .toast {
+  --toast-re-text: var(--normal-re-text);
+  --toast-re-bg: var(--normal-re-bg);
+  --toast-re-border: var(--normal-re-border);
+}
+
+.toaster .toast[data-rich-colors='true'].success {
+  --toast-re-text: var(--success-re-text);
+  --toast-re-bg: var(--success-re-bg);
+  --toast-re-border: var(--success-re-border);
+}
+
+.toaster .toast[data-rich-colors='true'].info {
+  --toast-re-text: var(--info-re-text);
+  --toast-re-bg: var(--info-re-bg);
+  --toast-re-border: var(--info-re-border);
+}
+
+.toaster .toast[data-rich-colors='true'].warning {
+  --toast-re-text: var(--warning-re-text);
+  --toast-re-bg: var(--warning-re-bg);
+  --toast-re-border: var(--warning-re-border);
+}
+
+.toaster .toast[data-rich-colors='true'].error {
+  --toast-re-text: var(--error-re-text);
+  --toast-re-bg: var(--error-re-bg);
+  --toast-re-border: var(--error-re-border);
+}
+
+/* ============================== */
+/*      Restyle Sonner Toast      */
+/* ============================== */
+
+/* -- Contextual border color for toasts when richColors is false -- */
+/* .toaster .toast.toast.toast.toast {
+  background: var(--toast-re-bg);
+  border-width: 1px;
+  border-style: solid;
+  color: var(--toast-re-text);
+}
+
+.toaster .toast.toast.toast.toast {
+  border-color: var(--normal-re-border);
+}
+
+.toaster .toast.toast.toast.toast.success {
+  border-color: var(--success-re-border);
+}
+
+.toaster .toast.toast.toast.toast.info {
+  border-color: var(--info-re-border);
+}
+
+.toaster .toast.toast.toast.toast.warning {
+  border-color: var(--warning-re-border);
+}
+
+.toaster .toast.toast.toast.toast.error {
+  border-color: var(--error-re-border);
+} */
+
+/* -- Default border color for toasts when richColors is false -- */
+.toaster .toast.toast.toast.toast {
+  background: var(--toast-re-bg);
+  border: 1px solid var(--toast-re-border);
+  color: var(--toast-re-text);
+}
+
+/* =================================== */
+/*      Restyle Sonner Toast Icon      */
+/* =================================== */
+
+.toaster .toast.toast.toast.toast .icon {
+  color: var(--normal-re-text);
+}
+
+.toaster .toast.toast.toast.toast.success .icon {
+  color: var(--success-re-text);
+}
+
+.toaster .toast.toast.toast.toast.info .icon {
+  color: var(--info-re-text);
+}
+
+.toaster .toast.toast.toast.toast.warning .icon {
+  color: var(--warning-re-text);
+}
+
+.toaster .toast.toast.toast.toast.error .icon {
+  color: var(--error-re-text);
+}
+
+/* ====================================== */
+/*      Restyle Sonner Toast Content      */
+/* ====================================== */
+
+.toaster .toast.toast.toast.toast .title {
+  color: inherit;
+}
+
+.toaster .toast.toast.toast.toast .description {
+  color: inherit;
+}
+
+/* ============================================ */
+/*      Restyle Sonner Toast Close Buttons      */
+/* ============================================ */
+
+.toaster .toast.toast.toast.toast .close-btn,
+.toaster .toast.toast.toast.toast .close-btn:hover,
+.toaster .toast.toast.toast.toast .close-btn:focus {
+  background: inherit;
+  border-color: inherit;
+  color: inherit;
+}
+
+/* ============================================= */
+/*      Restyle Sonner Toast Cancel Buttons      */
+/* ============================================= */
+
+/* -- Contextual color for cancel buttons when richColors is false -- */
+/* .toaster .toast.toast.toast.toast .cancel-btn,
+.toaster .toast.toast.toast.toast .cancel-btn:hover,
+.toaster .toast.toast.toast.toast .cancel-btn:focus {
+  background: transparent;
+  color: inherit;
+  border-width: 1px;
+  border-style: solid;
+}
+
+.toaster .toast.toast.toast.toast .cancel-btn,
+.toaster .toast.toast.toast.toast .cancel-btn:hover,
+.toaster .toast.toast.toast.toast .cancel-btn:focus {
+  border-color: var(--normal-re-text);
+}
+
+.toaster .toast.toast.toast.toast.success .cancel-btn,
+.toaster .toast.toast.toast.toast.success .cancel-btn:hover,
+.toaster .toast.toast.toast.toast.success .cancel-btn:focus {
+  border-color: var(--success-re-text);
+}
+
+.toaster .toast.toast.toast.toast.info .cancel-btn,
+.toaster .toast.toast.toast.toast.info .cancel-btn:hover,
+.toaster .toast.toast.toast.toast.info .cancel-btn:focus {
+  border-color: var(--info-re-text);
+}
+
+.toaster .toast.toast.toast.toast.warning .cancel-btn,
+.toaster .toast.toast.toast.toast.warning .cancel-btn:hover,
+.toaster .toast.toast.toast.toast.warning .cancel-btn:focus {
+  border-color: var(--warning-re-text);
+}
+
+.toaster .toast.toast.toast.toast.error .cancel-btn,
+.toaster .toast.toast.toast.toast.error .cancel-btn:hover,
+.toaster .toast.toast.toast.toast.error .cancel-btn:focus {
+  border-color: var(--error-re-text);
+} */
+
+/* -- Default color for cancel buttons when richColors is false -- */
+.toaster .toast.toast.toast.toast .cancel-btn,
+.toaster .toast.toast.toast.toast .cancel-btn:hover,
+.toaster .toast.toast.toast.toast .cancel-btn:focus {
+  background: transparent;
+  color: inherit;
+  border: 1px solid var(--toast-re-text);
+}
+
+/* ============================================= */
+/*      Restyle Sonner Toast Action Buttons      */
+/* ============================================= */
+
+/* -- Contextual color for action buttons when richColors is false -- */
+/* .toaster .toast.toast.toast.toast .action-btn,
+.toaster .toast.toast.toast.toast .action-btn:hover,
+.toaster .toast.toast.toast.toast .action-btn:focus {
+  border-width: 1px;
+  border-style: solid;
+}
+
+.toaster .toast.toast.toast.toast .action-btn,
+.toaster .toast.toast.toast.toast .action-btn:hover,
+.toaster .toast.toast.toast.toast .action-btn:focus {
+  background: var(--normal-re-text);
+  color: var(--normal-re-bg);
+  border-color: var(--normal-re-text);
+}
+
+.toaster .toast.toast.toast.toast.success .action-btn,
+.toaster .toast.toast.toast.toast.success .action-btn:hover,
+.toaster .toast.toast.toast.toast.success .action-btn:focus {
+  background: var(--success-re-text);
+  color: var(--success-re-bg);
+  border-color: var(--success-re-text);
+}
+
+.toaster .toast.toast.toast.toast.info .action-btn,
+.toaster .toast.toast.toast.toast.info .action-btn:hover,
+.toaster .toast.toast.toast.toast.info .action-btn:focus {
+  background: var(--info-re-text);
+  color: var(--info-re-bg);
+  border-color: var(--info-re-text);
+}
+
+.toaster .toast.toast.toast.toast.warning .action-btn,
+.toaster .toast.toast.toast.toast.warning .action-btn:hover,
+.toaster .toast.toast.toast.toast.warning .action-btn:focus {
+  background: var(--warning-re-text);
+  color: var(--warning-re-bg);
+  border-color: var(--warning-re-text);
+}
+
+.toaster .toast.toast.toast.toast.error .action-btn,
+.toaster .toast.toast.toast.toast.error .action-btn:hover,
+.toaster .toast.toast.toast.toast.error .action-btn:focus {
+  background: var(--error-re-text);
+  color: var(--error-re-bg);
+  border-color: var(--error-re-text);
+} */
+
+/* -- Default color for action buttons when richColors is false -- */
+.toaster .toast.toast.toast.toast .action-btn,
+.toaster .toast.toast.toast.toast .action-btn:hover,
+.toaster .toast.toast.toast.toast .action-btn:focus {
+  background: var(--toast-re-text);
+  color: var(--toast-re-bg);
+  border: 1px solid var(--toast-re-text);
+}
+
+/* ====================================================== */
+/*      Align Sonner Toast Action and Cancel Buttons      */
+/* ====================================================== */
+
+.toaster .toast.toast.toast.toast .cancel-btn,
+.toaster .toast.toast.toast.toast .action-btn {
+  margin-left: auto;
+}
+
+.toaster .toast.toast.toast.toast .cancel-btn ~ .action-btn:last-child {
+  margin-left: 0;
+}
