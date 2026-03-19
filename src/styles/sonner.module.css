@@ -16,82 +16,82 @@
 /* ====================================== */
 
 /* -- Light theme and inverted toasts in dark theme -- */
-.toaster,
-.toaster[data-sonner-theme='light'],
-.toaster[data-sonner-theme='dark'] .toast[data-invert='true'] {
-  --normal-re-bg: hsl(0, 0%, 100%);
-  --normal-re-border: hsl(0, 0%, 89.8%);
-  --normal-re-text: hsl(0, 0%, 4%);
+.rst-toaster,
+.rst-toaster[data-sonner-theme='light'],
+.rst-toaster[data-sonner-theme='dark'] .rst-toast[data-invert='true'] {
+  --rst-normal-bg: hsl(0, 0%, 100%);
+  --rst-normal-border: hsl(0, 0%, 89.8%);
+  --rst-normal-text: hsl(0, 0%, 4%);
 
-  --success-re-bg: hsl(143, 85%, 96%);
-  --success-re-border: hsl(145, 92%, 87%);
-  --success-re-text: hsl(140, 100%, 27%);
+  --rst-success-bg: hsl(143, 85%, 96%);
+  --rst-success-border: hsl(145, 92%, 87%);
+  --rst-success-text: hsl(140, 100%, 27%);
 
-  --info-re-bg: hsl(208, 100%, 97%);
-  --info-re-border: hsl(221, 91%, 93%);
-  --info-re-text: hsl(210, 92%, 45%);
+  --rst-info-bg: hsl(208, 100%, 97%);
+  --rst-info-border: hsl(221, 91%, 93%);
+  --rst-info-text: hsl(210, 92%, 45%);
 
-  --warning-re-bg: hsl(49, 100%, 97%);
-  --warning-re-border: hsl(49, 91%, 84%);
-  --warning-re-text: hsl(31, 92%, 45%);
+  --rst-warning-bg: hsl(49, 100%, 97%);
+  --rst-warning-border: hsl(49, 91%, 84%);
+  --rst-warning-text: hsl(31, 92%, 45%);
 
-  --error-re-bg: hsl(359, 100%, 97%);
-  --error-re-border: hsl(359, 100%, 94%);
-  --error-re-text: hsl(360, 100%, 45%);
+  --rst-error-bg: hsl(359, 100%, 97%);
+  --rst-error-border: hsl(359, 100%, 94%);
+  --rst-error-text: hsl(360, 100%, 45%);
 }
 
 /* -- Dark theme and inverted toasts in light theme -- */
-.toaster[data-sonner-theme='dark'],
-.toaster[data-sonner-theme='light'] .toast[data-invert='true'] {
-  --normal-re-bg: hsl(0, 0%, 8%);
-  --normal-re-border: hsl(0, 0%, 17%);
-  --normal-re-text: hsl(0, 0%, 98%);
+.rst-toaster[data-sonner-theme='dark'],
+.rst-toaster[data-sonner-theme='light'] .rst-toast[data-invert='true'] {
+  --rst-normal-bg: hsl(0, 0%, 8%);
+  --rst-normal-border: hsl(0, 0%, 17%);
+  --rst-normal-text: hsl(0, 0%, 98%);
 
-  --success-re-bg: hsl(150, 100%, 6%);
-  --success-re-border: hsl(147, 100%, 12%);
-  --success-re-text: hsl(150, 86%, 65%);
+  --rst-success-bg: hsl(150, 100%, 6%);
+  --rst-success-border: hsl(147, 100%, 12%);
+  --rst-success-text: hsl(150, 86%, 65%);
 
-  --info-re-bg: hsl(215, 100%, 6%);
-  --info-re-border: hsl(223, 43%, 17%);
-  --info-re-text: hsl(216, 87%, 65%);
+  --rst-info-bg: hsl(215, 100%, 6%);
+  --rst-info-border: hsl(223, 43%, 17%);
+  --rst-info-text: hsl(216, 87%, 65%);
 
-  --warning-re-bg: hsl(64, 100%, 6%);
-  --warning-re-border: hsl(60, 100%, 9%);
-  --warning-re-text: hsl(46, 87%, 65%);
+  --rst-warning-bg: hsl(64, 100%, 6%);
+  --rst-warning-border: hsl(60, 100%, 9%);
+  --rst-warning-text: hsl(46, 87%, 65%);
 
-  --error-re-bg: hsl(358, 76%, 10%);
-  --error-re-border: hsl(357, 89%, 16%);
-  --error-re-text: hsl(358, 100%, 81%);
+  --rst-error-bg: hsl(358, 76%, 10%);
+  --rst-error-border: hsl(357, 89%, 16%);
+  --rst-error-text: hsl(358, 100%, 81%);
 }
 
-.toaster .toast {
-  --toast-re-text: var(--normal-re-text);
-  --toast-re-bg: var(--normal-re-bg);
-  --toast-re-border: var(--normal-re-border);
+.rst-toaster .rst-toast {
+  --rst-toast-text: var(--rst-normal-text);
+  --rst-toast-bg: var(--rst-normal-bg);
+  --rst-toast-border: var(--rst-normal-border);
 }
 
-.toaster .toast[data-rich-colors='true'].success {
-  --toast-re-text: var(--success-re-text);
-  --toast-re-bg: var(--success-re-bg);
-  --toast-re-border: var(--success-re-border);
+.rst-toaster .rst-toast[data-rich-colors='true'].rst-success {
+  --rst-toast-text: var(--rst-success-text);
+  --rst-toast-bg: var(--rst-success-bg);
+  --rst-toast-border: var(--rst-success-border);
 }
 
-.toaster .toast[data-rich-colors='true'].info {
-  --toast-re-text: var(--info-re-text);
-  --toast-re-bg: var(--info-re-bg);
-  --toast-re-border: var(--info-re-border);
+.rst-toaster .rst-toast[data-rich-colors='true'].rst-info {
+  --rst-toast-text: var(--rst-info-text);
+  --rst-toast-bg: var(--rst-info-bg);
+  --rst-toast-border: var(--rst-info-border);
 }
 
-.toaster .toast[data-rich-colors='true'].warning {
-  --toast-re-text: var(--warning-re-text);
-  --toast-re-bg: var(--warning-re-bg);
-  --toast-re-border: var(--warning-re-border);
+.rst-toaster .rst-toast[data-rich-colors='true'].rst-warning {
+  --rst-toast-text: var(--rst-warning-text);
+  --rst-toast-bg: var(--rst-warning-bg);
+  --rst-toast-border: var(--rst-warning-border);
 }
 
-.toaster .toast[data-rich-colors='true'].error {
-  --toast-re-text: var(--error-re-text);
-  --toast-re-bg: var(--error-re-bg);
-  --toast-re-border: var(--error-re-border);
+.rst-toaster .rst-toast[data-rich-colors='true'].rst-error {
+  --rst-toast-text: var(--rst-error-text);
+  --rst-toast-bg: var(--rst-error-bg);
+  --rst-toast-border: var(--rst-error-border);
 }
 
 /* ============================== */
@@ -99,73 +99,73 @@
 /* ============================== */
 
 /* -- Contextual border color for toasts when richColors is false -- */
-/* .toaster .toast.toast.toast.toast {
-  background: var(--toast-re-bg);
+/* .rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'] {
+  background: var(--rst-toast-bg);
   border-width: 1px;
   border-style: solid;
-  color: var(--toast-re-text);
+  color: var(--rst-toast-text);
 }
 
-.toaster .toast.toast.toast.toast {
-  border-color: var(--normal-re-border);
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'] {
+  border-color: var(--rst-normal-border);
 }
 
-.toaster .toast.toast.toast.toast.success {
-  border-color: var(--success-re-border);
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'].rst-success {
+  border-color: var(--rst-success-border);
 }
 
-.toaster .toast.toast.toast.toast.info {
-  border-color: var(--info-re-border);
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'].rst-info {
+  border-color: var(--rst-info-border);
 }
 
-.toaster .toast.toast.toast.toast.warning {
-  border-color: var(--warning-re-border);
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'].rst-warning {
+  border-color: var(--rst-warning-border);
 }
 
-.toaster .toast.toast.toast.toast.error {
-  border-color: var(--error-re-border);
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'].rst-error {
+  border-color: var(--rst-error-border);
 } */
 
 /* -- Default border color for toasts when richColors is false -- */
-.toaster .toast.toast.toast.toast {
-  background: var(--toast-re-bg);
-  border: 1px solid var(--toast-re-border);
-  color: var(--toast-re-text);
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'] {
+  background: var(--rst-toast-bg);
+  border: 1px solid var(--rst-toast-border);
+  color: var(--rst-toast-text);
 }
 
 /* =================================== */
 /*      Restyle Sonner Toast Icon      */
 /* =================================== */
 
-.toaster .toast.toast.toast.toast .icon {
-  color: var(--normal-re-text);
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'] .rst-icon {
+  color: var(--rst-normal-text);
 }
 
-.toaster .toast.toast.toast.toast.success .icon {
-  color: var(--success-re-text);
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'].rst-success .rst-icon {
+  color: var(--rst-success-text);
 }
 
-.toaster .toast.toast.toast.toast.info .icon {
-  color: var(--info-re-text);
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'].rst-info .rst-icon {
+  color: var(--rst-info-text);
 }
 
-.toaster .toast.toast.toast.toast.warning .icon {
-  color: var(--warning-re-text);
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'].rst-warning .rst-icon {
+  color: var(--rst-warning-text);
 }
 
-.toaster .toast.toast.toast.toast.error .icon {
-  color: var(--error-re-text);
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'].rst-error .rst-icon {
+  color: var(--rst-error-text);
 }
 
 /* ====================================== */
 /*      Restyle Sonner Toast Content      */
 /* ====================================== */
 
-.toaster .toast.toast.toast.toast .title {
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'] .rst-title {
   color: inherit;
 }
 
-.toaster .toast.toast.toast.toast .description {
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'] .rst-description {
   color: inherit;
 }
 
@@ -173,9 +173,9 @@
 /*      Restyle Sonner Toast Close Buttons      */
 /* ============================================ */
 
-.toaster .toast.toast.toast.toast .close-btn,
-.toaster .toast.toast.toast.toast .close-btn:hover,
-.toaster .toast.toast.toast.toast .close-btn:focus {
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'] .rst-close-btn,
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'] .rst-close-btn:hover,
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'] .rst-close-btn:focus {
   background: inherit;
   border-color: inherit;
   color: inherit;
@@ -186,52 +186,52 @@
 /* ============================================= */
 
 /* -- Contextual color for cancel buttons when richColors is false -- */
-/* .toaster .toast.toast.toast.toast .cancel-btn,
-.toaster .toast.toast.toast.toast .cancel-btn:hover,
-.toaster .toast.toast.toast.toast .cancel-btn:focus {
+/* .rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'] .rst-cancel-btn,
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'] .rst-cancel-btn:hover,
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'] .rst-cancel-btn:focus {
   background: transparent;
   color: inherit;
   border-width: 1px;
   border-style: solid;
 }
 
-.toaster .toast.toast.toast.toast .cancel-btn,
-.toaster .toast.toast.toast.toast .cancel-btn:hover,
-.toaster .toast.toast.toast.toast .cancel-btn:focus {
-  border-color: var(--normal-re-text);
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'] .rst-cancel-btn,
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'] .rst-cancel-btn:hover,
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'] .rst-cancel-btn:focus {
+  border-color: var(--rst-normal-text);
 }
 
-.toaster .toast.toast.toast.toast.success .cancel-btn,
-.toaster .toast.toast.toast.toast.success .cancel-btn:hover,
-.toaster .toast.toast.toast.toast.success .cancel-btn:focus {
-  border-color: var(--success-re-text);
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'].rst-success .rst-cancel-btn,
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'].rst-success .rst-cancel-btn:hover,
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'].rst-success .rst-cancel-btn:focus {
+  border-color: var(--rst-success-text);
 }
 
-.toaster .toast.toast.toast.toast.info .cancel-btn,
-.toaster .toast.toast.toast.toast.info .cancel-btn:hover,
-.toaster .toast.toast.toast.toast.info .cancel-btn:focus {
-  border-color: var(--info-re-text);
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'].rst-info .rst-cancel-btn,
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'].rst-info .rst-cancel-btn:hover,
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'].rst-info .rst-cancel-btn:focus {
+  border-color: var(--rst-info-text);
 }
 
-.toaster .toast.toast.toast.toast.warning .cancel-btn,
-.toaster .toast.toast.toast.toast.warning .cancel-btn:hover,
-.toaster .toast.toast.toast.toast.warning .cancel-btn:focus {
-  border-color: var(--warning-re-text);
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'].rst-warning .rst-cancel-btn,
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'].rst-warning .rst-cancel-btn:hover,
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'].rst-warning .rst-cancel-btn:focus {
+  border-color: var(--rst-warning-text);
 }
 
-.toaster .toast.toast.toast.toast.error .cancel-btn,
-.toaster .toast.toast.toast.toast.error .cancel-btn:hover,
-.toaster .toast.toast.toast.toast.error .cancel-btn:focus {
-  border-color: var(--error-re-text);
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'].rst-error .rst-cancel-btn,
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'].rst-error .rst-cancel-btn:hover,
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'].rst-error .rst-cancel-btn:focus {
+  border-color: var(--rst-error-text);
 } */
 
 /* -- Default color for cancel buttons when richColors is false -- */
-.toaster .toast.toast.toast.toast .cancel-btn,
-.toaster .toast.toast.toast.toast .cancel-btn:hover,
-.toaster .toast.toast.toast.toast .cancel-btn:focus {
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'] .rst-cancel-btn,
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'] .rst-cancel-btn:hover,
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'] .rst-cancel-btn:focus {
   background: transparent;
   color: inherit;
-  border: 1px solid var(--toast-re-text);
+  border: 1px solid var(--rst-toast-text);
 }
 
 /* ============================================= */
@@ -239,71 +239,74 @@
 /* ============================================= */
 
 /* -- Contextual color for action buttons when richColors is false -- */
-/* .toaster .toast.toast.toast.toast .action-btn,
-.toaster .toast.toast.toast.toast .action-btn:hover,
-.toaster .toast.toast.toast.toast .action-btn:focus {
+/* .rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'] .rst-action-btn,
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'] .rst-action-btn:hover,
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'] .rst-action-btn:focus {
   border-width: 1px;
   border-style: solid;
 }
 
-.toaster .toast.toast.toast.toast .action-btn,
-.toaster .toast.toast.toast.toast .action-btn:hover,
-.toaster .toast.toast.toast.toast .action-btn:focus {
-  background: var(--normal-re-text);
-  color: var(--normal-re-bg);
-  border-color: var(--normal-re-text);
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'] .rst-action-btn,
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'] .rst-action-btn:hover,
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'] .rst-action-btn:focus {
+  background: var(--rst-normal-text);
+  color: var(--rst-normal-bg);
+  border-color: var(--rst-normal-text);
 }
 
-.toaster .toast.toast.toast.toast.success .action-btn,
-.toaster .toast.toast.toast.toast.success .action-btn:hover,
-.toaster .toast.toast.toast.toast.success .action-btn:focus {
-  background: var(--success-re-text);
-  color: var(--success-re-bg);
-  border-color: var(--success-re-text);
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'].rst-success .rst-action-btn,
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'].rst-success .rst-action-btn:hover,
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'].rst-success .rst-action-btn:focus {
+  background: var(--rst-success-text);
+  color: var(--rst-success-bg);
+  border-color: var(--rst-success-text);
 }
 
-.toaster .toast.toast.toast.toast.info .action-btn,
-.toaster .toast.toast.toast.toast.info .action-btn:hover,
-.toaster .toast.toast.toast.toast.info .action-btn:focus {
-  background: var(--info-re-text);
-  color: var(--info-re-bg);
-  border-color: var(--info-re-text);
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'].rst-info .rst-action-btn,
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'].rst-info .rst-action-btn:hover,
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'].rst-info .rst-action-btn:focus {
+  background: var(--rst-info-text);
+  color: var(--rst-info-bg);
+  border-color: var(--rst-info-text);
 }
 
-.toaster .toast.toast.toast.toast.warning .action-btn,
-.toaster .toast.toast.toast.toast.warning .action-btn:hover,
-.toaster .toast.toast.toast.toast.warning .action-btn:focus {
-  background: var(--warning-re-text);
-  color: var(--warning-re-bg);
-  border-color: var(--warning-re-text);
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'].rst-warning .rst-action-btn,
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'].rst-warning .rst-action-btn:hover,
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'].rst-warning .rst-action-btn:focus {
+  background: var(--rst-warning-text);
+  color: var(--rst-warning-bg);
+  border-color: var(--rst-warning-text);
 }
 
-.toaster .toast.toast.toast.toast.error .action-btn,
-.toaster .toast.toast.toast.toast.error .action-btn:hover,
-.toaster .toast.toast.toast.toast.error .action-btn:focus {
-  background: var(--error-re-text);
-  color: var(--error-re-bg);
-  border-color: var(--error-re-text);
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'].rst-error .rst-action-btn,
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'].rst-error .rst-action-btn:hover,
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'].rst-error .rst-action-btn:focus {
+  background: var(--rst-error-text);
+  color: var(--rst-error-bg);
+  border-color: var(--rst-error-text);
 } */
 
 /* -- Default color for action buttons when richColors is false -- */
-.toaster .toast.toast.toast.toast .action-btn,
-.toaster .toast.toast.toast.toast .action-btn:hover,
-.toaster .toast.toast.toast.toast .action-btn:focus {
-  background: var(--toast-re-text);
-  color: var(--toast-re-bg);
-  border: 1px solid var(--toast-re-text);
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'] .rst-action-btn,
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'] .rst-action-btn:hover,
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'] .rst-action-btn:focus {
+  background: var(--rst-toast-text);
+  color: var(--rst-toast-bg);
+  border: 1px solid var(--rst-toast-text);
 }
 
 /* ====================================================== */
 /*      Align Sonner Toast Action and Cancel Buttons      */
 /* ====================================================== */
 
-.toaster .toast.toast.toast.toast .cancel-btn,
-.toaster .toast.toast.toast.toast .action-btn {
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'] .rst-cancel-btn,
+.rst-toaster .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true'] .rst-action-btn {
   margin-left: auto;
 }
 
-.toaster .toast.toast.toast.toast .cancel-btn ~ .action-btn:last-child {
+.rst-toaster
+  .rst-toast.rst-toast.rst-toast.rst-toast[data-styled='true']
+  .rst-cancel-btn
+  ~ .rst-action-btn:last-child {
   margin-left: 0;
 }

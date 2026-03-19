@@ -13,6 +13,24 @@ import { useEffect } from 'react';
 import { Toaster as Sonner, useSonner, type ToasterProps } from 'sonner';
 import styles from '@/styles/sonner.module.css';
 
+const toastOptions: NonNullable<ToasterProps['toastOptions']> = {
+  className: styles['rst-toast'],
+  classNames: {
+    success: styles['rst-success'],
+    info: styles['rst-info'],
+    warning: styles['rst-warning'],
+    error: styles['rst-error'],
+    loading: styles['rst-loading'],
+    closeButton: styles['rst-close-btn'],
+    actionButton: styles['rst-action-btn'],
+    cancelButton: styles['rst-cancel-btn'],
+    content: styles['rst-content'],
+    title: styles['rst-title'],
+    description: styles['rst-description'],
+    icon: styles['rst-icon']
+  }
+};
+
 const Toaster = ({ ...props }: ToasterProps) => {
   const { theme = 'system' } = useTheme();
 
@@ -21,7 +39,7 @@ const Toaster = ({ ...props }: ToasterProps) => {
       <EnsureDefaultIcon />
       <Sonner
         theme={theme as ToasterProps['theme']}
-        className={`${styles.toaster} group`}
+        className={`${styles['rst-toaster']} group`}
         icons={{
           success: <CircleCheckIcon className="size-4" />,
           info: <InfoIcon className="size-4" />,
@@ -38,23 +56,7 @@ const Toaster = ({ ...props }: ToasterProps) => {
             '--border-radius': 'var(--radius)'
           } as React.CSSProperties
         }
-        toastOptions={{
-          className: styles.toast,
-          classNames: {
-            success: styles.success,
-            info: styles.info,
-            warning: styles.warning,
-            error: styles.error,
-            loading: styles.loading,
-            closeButton: styles['close-btn'],
-            actionButton: styles['action-btn'],
-            cancelButton: styles['cancel-btn'],
-            content: styles.content,
-            title: styles.title,
-            description: styles.description,
-            icon: styles.icon
-          }
-        }}
+        toastOptions={toastOptions}
         visibleToasts={6}
         duration={5000}
         {...props}

@@ -29,7 +29,7 @@ export default function SonnerVariants({
 
   return (
     <div
-      className={`${styles.toaster} flex flex-wrap gap-2`}
+      className={`${styles['rst-toaster']} flex flex-wrap gap-2`}
       data-sonner-theme={resolvedTheme}
     >
       {(['default', 'info', 'success', 'warning', 'error'] as const).map(
@@ -38,10 +38,12 @@ export default function SonnerVariants({
             key={type}
             variant="outline"
             className={
-              `${styles.toast} w-22` + (styles[type] ? ` ${styles[type]}` : '')
+              `${styles['rst-toast']} w-22` +
+              (styles[`rst-${type}`] ? ` ${styles[`rst-${type}`]}` : '')
             }
             data-rich-colors={richColors}
             data-invert={invertColors}
+            data-styled={true}
             onClick={() => {
               const toastFn =
                 type === 'default'
