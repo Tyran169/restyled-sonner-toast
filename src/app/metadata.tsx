@@ -1,3 +1,4 @@
+/* eslint-disable @next/next/no-css-tags */
 import { Metadata } from 'next';
 import { preload } from 'react-dom';
 
@@ -112,4 +113,12 @@ export function preLoadResources() {
     type: 'image/webp',
     fetchPriority: 'high'
   });
+}
+
+export function RootHead() {
+  return (
+    <head>
+      <link rel="stylesheet" href="/styles/restyled-sonner-toast.css" />
+    </head>
+  );
 }

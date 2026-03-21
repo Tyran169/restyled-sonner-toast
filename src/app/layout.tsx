@@ -1,8 +1,8 @@
 import { Geist, Geist_Mono } from 'next/font/google';
 import './globals.css';
-import { preLoadResources, rootMetadata } from './metadata';
+import { preLoadResources, RootHead, rootMetadata } from './metadata';
 import { ThemeProvider } from '@/providers/theme-provider';
-import { Toaster } from '@/components/ui/sonner';
+import { Toaster } from '@/components/ui/sonner-demo';
 
 const geistSans = Geist({
   variable: '--font-sans',
@@ -29,6 +29,7 @@ export default function RootLayout({
       suppressHydrationWarning
       className={`${geistSans.variable} ${geistMono.variable}`}
     >
+      <RootHead />
       <body className="antialiased">
         <ThemeProvider
           attribute="class"

@@ -5,7 +5,6 @@ import { Skeleton } from '@/components/ui/skeleton';
 import { useMounted } from '@/hooks/use-mounted';
 import { useTheme } from 'next-themes';
 import { toast } from 'sonner';
-import styles from '@/styles/sonner.module.css';
 
 export default function SonnerVariants({
   richColors = false,
@@ -29,7 +28,7 @@ export default function SonnerVariants({
 
   return (
     <div
-      className={`${styles['rst-toaster']} flex flex-wrap gap-2`}
+      className="rst-toaster flex flex-wrap gap-2"
       data-sonner-theme={resolvedTheme}
     >
       {(['default', 'info', 'success', 'warning', 'error'] as const).map(
@@ -37,10 +36,7 @@ export default function SonnerVariants({
           <Button
             key={type}
             variant="outline"
-            className={
-              `${styles['rst-toast']} w-22` +
-              (styles[`rst-${type}`] ? ` ${styles[`rst-${type}`]}` : '')
-            }
+            className={`rst-toast w-22 ${type !== 'default' ? `rst-${type}` : ''}`}
             data-rich-colors={richColors}
             data-invert={invertColors}
             data-styled={true}

@@ -43,46 +43,49 @@ for clearer visual feedback.
 
 ### 🎛 Customization
 
-This restyle relies on **CSS variables**, making it easy to adjust
-colors to match your design system.
+All styles are powered by **CSS variables**, so you can easily override them.
 
 Example:
 
 ```css
-.toaster {
-  --success-re-bg: hsl(143, 85%, 96%);
-  --success-re-border: hsl(145, 92%, 87%);
-  --success-re-text: hsl(140, 100%, 27%);
+.rst-toaster {
+  --rst-success-bg: hsl(143, 85%, 96%);
+  --rst-success-border: hsl(145, 92%, 87%);
+  --rst-success-text: hsl(140, 100%, 27%);
+
+  --rst-cancel-btn-success-bg: rgba(0, 138, 46, 0.18);
 }
 ```
 
-You can override any variable in your global CSS to customize the
-appearance of the toasts.
-
-#### Supported variables
+### Available variables
 
 ```css
---normal-re-bg
---normal-re-border
---normal-re-text
+--rst-normal-bg
+--rst-normal-border
+--rst-normal-text
 
---success-re-bg
---success-re-border
---success-re-text
+--rst-success-bg
+--rst-success-border
+--rst-success-text
 
---info-re-bg
---info-re-border
---info-re-text
+--rst-info-bg
+--rst-info-border
+--rst-info-text
 
---warning-re-bg
---warning-re-border
---warning-re-text
+--rst-warning-bg
+--rst-warning-border
+--rst-warning-text
 
---error-re-bg
---error-re-border
---error-re-text
+--rst-error-bg
+--rst-error-border
+--rst-error-text
+
+--rst-cancel-btn-normal-bg
+--rst-cancel-btn-success-bg
+--rst-cancel-btn-info-bg
+--rst-cancel-btn-warning-bg
+--rst-cancel-btn-error-bg
 ```
-
 ---
 
 ### 💡 Why

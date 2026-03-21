@@ -11,23 +11,23 @@ import {
 import { useTheme } from 'next-themes';
 import { useEffect } from 'react';
 import { Toaster as Sonner, useSonner, type ToasterProps } from 'sonner';
-import styles from '@/styles/sonner.module.css';
+import '@/styles/sonner.css';
 
 const toastOptions: NonNullable<ToasterProps['toastOptions']> = {
-  className: styles['rst-toast'],
   classNames: {
-    success: styles['rst-success'],
-    info: styles['rst-info'],
-    warning: styles['rst-warning'],
-    error: styles['rst-error'],
-    loading: styles['rst-loading'],
-    closeButton: styles['rst-close-btn'],
-    actionButton: styles['rst-action-btn'],
-    cancelButton: styles['rst-cancel-btn'],
-    content: styles['rst-content'],
-    title: styles['rst-title'],
-    description: styles['rst-description'],
-    icon: styles['rst-icon']
+    toast: 'cn-toast rst-toast',
+    success: 'rst-success',
+    info: 'rst-info',
+    warning: 'rst-warning',
+    error: 'rst-error',
+    loading: 'rst-loading',
+    closeButton: 'rst-close-btn',
+    actionButton: 'rst-action-btn',
+    cancelButton: 'rst-cancel-btn',
+    content: 'rst-content',
+    title: 'rst-title',
+    description: 'rst-description',
+    icon: 'rst-icon'
   }
 };
 
@@ -39,7 +39,7 @@ const Toaster = ({ ...props }: ToasterProps) => {
       <EnsureDefaultIcon />
       <Sonner
         theme={theme as ToasterProps['theme']}
-        className={`${styles['rst-toaster']} group`}
+        className="toaster group rst-toaster"
         icons={{
           success: <CircleCheckIcon className="size-4" />,
           info: <InfoIcon className="size-4" />,
